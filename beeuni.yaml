@@ -1,2 +1,4 @@
 builtin_agents:
   my_beeuni: true
+project:
+  name: first try
